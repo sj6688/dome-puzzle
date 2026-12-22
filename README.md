@@ -4,6 +4,13 @@
 
 ![游戏界面预览](docs/preview.png)
 
+## 下载
+
+- **Windows x64 可执行版**：[DomePuzzle-v1.0.0-Windows-x64.zip](https://github.com/sj6688/dome-puzzle/releases/download/v1.0.0/DomePuzzle-v1.0.0-Windows-x64.zip)
+- **校验文件**：[DomePuzzle-v1.0.0-Windows-x64.zip.sha256](https://github.com/sj6688/dome-puzzle/releases/download/v1.0.0/DomePuzzle-v1.0.0-Windows-x64.zip.sha256)
+
+解压后双击 `DomePuzzle.exe` 即可游玩。也可以按照下面的“快速开始”直接运行源码。
+
 ## 功能
 
 - **3×3 九宫格**：八个图块、一个空位，使用方向键移动图块。
